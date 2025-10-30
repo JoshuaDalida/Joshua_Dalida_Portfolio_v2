@@ -1,0 +1,55 @@
+// prisma/schema.prisma
+// Learn more: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mongodb"
+  url      = env("DATABASE_URL")
+}
+
+model Education{
+  id          String @id @default(auto()) @map("_id") @db.ObjectId
+  Year        String
+  School      String
+  Award       String
+}
+
+model Hobbies{
+    id          String @id @default(auto()) @map("_id") @db.ObjectId
+    Name        String
+}
+
+model Jobs {
+  id      String @id @default(auto()) @map("_id") @db.ObjectId
+  Company String
+  Year    String
+  Role    String
+}
+model Projects {
+  id          String @id @default(auto()) @map("_id") @db.ObjectId
+  Title       String
+  Description String?
+  TechStack   String[]      
+}
+
+model Skills {
+  id   String @id @default(auto()) @map("_id") @db.ObjectId
+  Name String
+}
+
+model Stack {
+  id   String @id @default(auto()) @map("_id") @db.ObjectId
+  Name String
+}
+
+
+
+
+
+
+
+
+

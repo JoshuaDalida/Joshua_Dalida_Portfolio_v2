@@ -1,0 +1,41 @@
+.navbar{
+    position: fixed;
+    width: 100%;
+    padding-right: 5rem;
+    background-color: #151515;
+    display: flex;
+    text-align: end;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.navbar_scroll{
+  background-color: #151515;
+  position: fixed;
+  width: 85%;
+  padding-right: 5rem;
+  border-radius: 5rem;
+}
+
+.navbar_container {
+  display: flex;
+  align-items: center;
+  margin: 1rem;
+}
+.navbar_button {
+  padding: 1rem 1.6rem;
+  margin: 0;
+  text-decoration: none;
+  display: inline-block;
+  color: inherit;
+  font-size: 20px;
+}
+
+.navbar_button:hover{
+  font-size:1rem;
+  font-weight: bolder;
+}
+
+
+
+
